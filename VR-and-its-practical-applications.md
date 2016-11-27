@@ -1,4 +1,4 @@
-####VR is here, and it seems to be here to stay. This journal contains only a small number of papers that relate to VR, the aspect of which is on the applications for VR in real world situations as well as the human interface design that was approached by each paper.
+####VR is here, and it seems to be here to stay. This wiki contains only a small number of papers that relate to VR, the aspect of which is on the applications for VR in real world situations as well as the human interface design that was approached by each paper.
 
 ##Paper 1
 ###Virtual Reality for Skin Exploration
