@@ -2,7 +2,7 @@
 
 ##Paper 1
 ###Virtual Reality for Skin Exploration
-Background: We have developed and set up the SkinExplorer™ platform, a new tool to exploit and rebuild serial confocal images into 3D numerical models [1, 2]. The acquisitions using confocal microscopy allow visualizing cutaneous components as elastic fibers, melanocytes and keratinocytes etc... These diversified sources of data participate to create numerical 3D volume models with high quality of visualization.
+Background: We have developed and set up the SkinExplorer™ platform, a new tool to exploit and rebuild serial confocal images into 3D numerical models. The acquisitions using confocal microscopy allow visualizing cutaneous components as elastic fibers, melanocytes and keratinocytes etc... These diversified sources of data participate to create numerical 3D volume models with high quality of visualization.
 		
 Objective: To create a Virtual Reality (VR) experience, to communicate and change the perception of skin structures by virtualization mode.
 		
