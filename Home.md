@@ -5,3 +5,16 @@ Link:http://web.a.ebscohost.com.ezproxy.falmouth.ac.uk/ehost/pdfviewer/pdfviewer
 ##Hardware Interfaces for VR Applications: Evaluation on Prototypes
 With virtual reality, the headset itself is the sole item that puts the user into the virtually created space. Adding two audio perspectives can make a 3D soundscape, by using headphones it can immerse the player so they can hear and see what they are doing. This is similar to kinesthetics where the player has other senses engaged, where the player feels different sensations.
 Link:http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7363283 
+
+##Understanding Virtual Reality
+William R. Sherman & Alan B. Craig wrote a book on Understanding Virtual Reality, it explains four key elements of a virtual reality experience; I used these on my VR project in the sense that I needed to understand what makes a VR experience so unique, in doing so I learnt the importance of some elements. I read the 4 key elements and tried to apply them too my project.
+
+Key Element 1: The Virtual World, this gave me an understanding that a virtual world can only exist in the creator’s mind much like a script for a film. I took this as an opportunity to explore designs in the Unreal Development Kit. After all, designs I have stuck with a low poly design. See Design for further information on this.
+
+Key Element 2: Immersion, this explains the two types of immersion: Physical and Mental.
+Physical – Fully body experience like THE VOID in Utah, America. 
+Mental - Home VR experience such as the Oculus Rift.
+
+Key Element 3: Sensory Feedback, this discusses the importance of providing feedback for the player using the VR system and virtual environment, without this element you are not achieving immersion. It taught me that I could use features like body positioning to make the player aware where he/she is in the virtual world, I will use this for my project when the player is losing points due to movement I could use haptic feedback to make them aware of the loss of points.
+
+Key Element 4: Interactivity, this explained the importance of interactivity, without it a VR experience would be null, and while the writers explained that you do not need 3D graphics for interactivity it got me exploring more and more ways of achieving immersion. 
